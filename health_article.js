@@ -1,6 +1,6 @@
 const xhr = new XMLHttpRequest();
 
-var url = './healt_article.json';
+var url = './health_article.json';
 
 xhr.open('GET', url, true);
 xhr.responseType = 'json';
